@@ -19,7 +19,7 @@ SOURCE = RACINE / 'index.html'
 
 PAGES = [
     ('accueil', 'Accueil', '/'),
-    ('services', 'Mes prestations', '/catalogue'),
+    ('services', 'Mes prestations', '/prestations'),
     ('realisations', 'Réalisations', '/realisations'),
     ('sap', 'Le demi-tarif', '/avantage-sap'),
     ('devis', 'Demande de devis', '/devis'),

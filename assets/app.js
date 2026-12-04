@@ -342,7 +342,7 @@ const PAGES = {
         description: "Jardinier à domicile à Mazamet, Castres et Aiguefonde : taille de haies, tonte, débroussaillage, petit bricolage. −50 % sur les prestations éligibles."
     },
     'services': {
-        url: 'https://le-bon-geste.fr/catalogue',
+        url: 'https://le-bon-geste.fr/prestations',
         title: "Entretien de jardin à Mazamet et Castres | Le bon geste",
         description: "L'entretien qu'on demande à un paysagiste, à Mazamet et Castres : taille de haies, tonte, débroussaillage, terrasses, petit bricolage. Devis gratuit."
     },
@@ -641,7 +641,7 @@ window.addEventListener('scroll', function() {
 // Fait correspondre un chemin d'URL à un identifiant de page connu
 function resolvePathToPageId(path) {
     if (path === '/' || path === '' || path.indexOf('index.html') !== -1) return 'accueil';
-    if (path.indexOf('catalogue') !== -1) return 'services';
+    if (path.indexOf('prestations') !== -1 || path.indexOf('catalogue') !== -1) return 'services';
     if (path.indexOf('avantage-sap') !== -1 || path.indexOf('avantage-unipros') !== -1) return 'sap';
     if (path.indexOf('guide-urssaf') !== -1 || path.indexOf('guide-unipros') !== -1) return 'guide';
     if (path.indexOf('/conseils/') === 0 && path.length > 10) return 'article';

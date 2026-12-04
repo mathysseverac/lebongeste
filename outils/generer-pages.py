@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Génère une page HTML par adresse du site (catalogue.html, faq.html…) à partir de index.html.
+"""Génère une page HTML par adresse du site (prestations.html, faq.html…) à partir de index.html.
 
 Pourquoi : le site est une seule page qui change de contenu en JavaScript. Sans ces fichiers,
 Google reçoit d'abord le titre et la description de l'accueil sur toutes les adresses.
