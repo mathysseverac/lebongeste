@@ -339,27 +339,27 @@ const PAGES = {
     'accueil': {
         url: 'https://le-bon-geste.fr/',
         title: "Le bon geste, jardinier à Mazamet (Tarn)",
-        description: "Jardinier et multiservices à Mazamet et Aiguefonde : taille de haies, tonte, débroussaillage, petit bricolage. Services à la personne : 50 % de crédit d'impôt déduits tout de suite."
+        description: "Jardinier et multiservices à Mazamet et Aiguefonde : taille de haies, tonte, débroussaillage, petit bricolage. Services à la personne : 50 % de crédit d'impôt, déductible dès la facture avec l'Avance immédiate."
     },
     'services': {
         url: 'https://le-bon-geste.fr/catalogue',
         title: "Entretien de jardin, taille de haies, bricolage à Mazamet | Le bon geste",
-        description: "Jardinier à domicile à Mazamet et Aiguefonde : taille de haies, tonte, débroussaillage, nettoyage de terrasses, petit bricolage, assistance informatique. 50 % déduits."
+        description: "Jardinier à domicile à Mazamet et Aiguefonde : taille de haies, tonte, débroussaillage, nettoyage de terrasses, petit bricolage, assistance informatique. 50 % de crédit d'impôt."
     },
     'sap': {
         url: 'https://le-bon-geste.fr/avantage-sap',
-        title: "Crédit d'impôt jardinage : 50 % déduits tout de suite | Le bon geste",
-        description: "Services à la personne à Mazamet : le crédit d'impôt de 50 % sur le jardinage et les petits travaux est déduit tout de suite de la facture, via Unipros."
+        title: "Crédit d'impôt jardinage de 50 % et Avance immédiate | Le bon geste",
+        description: "Services à la personne à Mazamet : le crédit d'impôt de 50 % sur le jardinage et les petits travaux, déductible dès la facture avec l'Avance immédiate via AdomSAP (sous réserve d'acceptation)."
     },
     'guide': {
         url: 'https://le-bon-geste.fr/guide-urssaf',
-        title: "Facturation Unipros : le mode d'emploi | Le bon geste",
-        description: "Comment fonctionne la facturation via la coopérative Unipros pour vos travaux à domicile avec Le bon geste à Mazamet : étapes et conditions."
+        title: "Payer avec AdomSAP : le mode d'emploi | Le bon geste",
+        description: "Comment fonctionnent la facturation par la coopérative AdomSAP et l'Avance immédiate pour vos travaux à domicile avec Le bon geste à Mazamet : étapes et conditions."
     },
     'realisations': {
         url: 'https://le-bon-geste.fr/realisations',
         title: "Avant, après : haies taillées autour de Mazamet | Le bon geste",
-        description: "Photos avant et après de mes chantiers de taille de haies et d'arbustes à Mazamet et alentours. Devis gratuit, 50 % déduits via Unipros."
+        description: "Photos avant et après de mes chantiers de taille de haies et d'arbustes à Mazamet et alentours. Devis gratuit, 50 % de crédit d'impôt."
     },
     'conseils': {
         url: 'https://le-bon-geste.fr/conseils',
@@ -379,7 +379,7 @@ const PAGES = {
     'faq': {
         url: 'https://le-bon-geste.fr/faq',
         title: "FAQ jardinage et petits travaux à Mazamet | Le bon geste",
-        description: "Prestations, devis gratuit, déduction de 50 % via Unipros, zone d'intervention autour de Mazamet : les réponses aux questions fréquentes."
+        description: "Prestations, devis gratuit, crédit d'impôt de 50 % et Avance immédiate via AdomSAP, zone d'intervention autour de Mazamet : les réponses aux questions fréquentes."
     },
     'mentions': {
         url: 'https://le-bon-geste.fr/mentions-legales',
@@ -732,7 +732,7 @@ document.addEventListener('click', function(event) {
             }
         }
         navigateTo(event, el.getAttribute('data-nav'));
-        // Lien vers un endroit précis de la page (ex. espace Unipros du guide)
+        // Lien vers un endroit précis de la page (ex. espace AdomSAP du guide)
         const scrollTarget = el.getAttribute('data-scroll');
         if (scrollTarget) {
             setTimeout(function () {
@@ -809,7 +809,7 @@ if (dropzoneLabel && photoInput) {
     var PHRASES = [
         "Bonjour ! Moi c'est Sylvain.",
         "Une haie à tailler ? Je passe faire le devis, c'est gratuit.",
-        "Avec Unipros, vous ne payez que la moitié de la facture.",
+        "Avec le crédit d'impôt, ça vous revient à moitié prix.",
         "Je réponds sous 24 à 48 h. Promis.",
         "Mazamet, Aiguefonde et alentours : j'arrive !",
         "Pelouse, terrasse, étagère à fixer : on en parle ?"
@@ -818,10 +818,10 @@ if (dropzoneLabel && photoInput) {
     // Message de l'assistant selon la page
     var MESSAGES = {
         accueil: "Bonjour ! Je suis Sylvain. Je peux vous aider ?",
-        services: "Toutes ces prestations donnent droit aux 50 % déduits. Une question sur l'une d'elles ?",
-        realisations: "Votre jardin ressemble aux photos de gauche ? Je passe faire le devis.",
-        sap: "Avec Unipros, vous ne réglez que la moitié. Je m'occupe du reste avec la coopérative.",
-        guide: "Pas de démarche compliquée : je transmets le devis, Unipros vous envoie la facture.",
+        services: "Toutes ces prestations ouvrent droit au crédit d'impôt de 50 %. Une question sur l'une d'elles ?",
+        realisations: "Un travail du même genre chez vous ? Je passe faire le devis, c'est gratuit.",
+        sap: "Avec l'Avance immédiate, vous pouvez ne régler que la moitié. Je vous aide pour l'inscription.",
+        guide: "Pas de démarche compliquée : je transmets le devis, AdomSAP vous envoie la facture.",
         devis: "Quelques infos et une photo si vous pouvez, et je vous rappelle sous 24 à 48 h.",
         contact: "Le plus simple, c'est de m'appeler. Sinon, laissez-moi un message.",
         faq: "Vous ne trouvez pas votre réponse ? Appelez-moi, ce sera plus rapide.",

@@ -61,7 +61,7 @@ const VOIX = `Tu écris pour le blog « Conseils » du site le-bon-geste.fr, au 
 Sylvain est jardinier et homme toutes mains à Mazamet et Aiguefonde (Tarn), dans un rayon de 20 km.
 Il taille les haies, tond, débroussaille, nettoie les terrasses et allées, fait du petit bricolage et de l'assistance informatique à domicile.
 Ce n'est pas un paysagiste : pas de création de jardin, pas de plantation, pas de maçonnerie.
-Ses clients sont surtout des retraités. Il passe par la coopérative Unipros : le client ne paie que 50 % de la facture (crédit d'impôt des services à la personne déduit tout de suite).
+Ses clients sont surtout des retraités. Il passe par la coopérative AdomSAP : ses prestations ouvrent droit au crédit d'impôt de 50 % des services à la personne. Avec l'Avance immédiate de l'Urssaf, le client peut ne régler que la moitié dès la facture, mais seulement si son inscription est acceptée par AdomSAP et l'Urssaf : ne présente jamais ça comme automatique ou garanti. Ne parle jamais d'Unipros.
 
 Façon d'écrire :
 - à la première personne (« je »), au vouvoiement pour le lecteur, ton simple et chaleureux d'artisan, phrases courtes et claires ;
@@ -140,7 +140,7 @@ ${extraits.map((x, i) => `[${i + 1}] ${x.titre} (${x.url})\n${x.extrait}`).join(
 - 3 à 5 intertitres écrits « ## Intertitre », formulés simplement ;
 - paragraphes courts ; une liste « - » seulement si elle aide vraiment ;
 - cite Mazamet ou les communes voisines une ou deux fois, naturellement, pas plus ;
-- termine par un paragraphe pratique ; ne parle d'Unipros et des 50 % qu'une fois, en une phrase, seulement si ça a un rapport ;
+- termine par un paragraphe pratique ; ne parle d'AdomSAP et du crédit d'impôt de 50 % qu'une fois, en une phrase, seulement si ça a un rapport ;
 - pas de titre « # » dans le corps.`;
   const r = await claudeOutil(env, VOIX, message, {
     name: 'article',

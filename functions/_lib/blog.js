@@ -34,7 +34,7 @@ ${a.photo ? `<figure class="n-article-photo">${image(a.photo, a.photo_alt || a.t
 <div class="n-article-corps">${versHTML(a.corps)}</div>
 <aside class="n-article-fin">
 <h2>Besoin d'un coup de main ?</h2>
-<p>Je passe voir chez vous et je fais un devis gratuit. Avec Unipros, vous ne payez que la moitié de la facture.</p>
+<p>Je passe voir chez vous et je fais un devis gratuit. Mes prestations ouvrent droit au crédit d'impôt de 50 %.</p>
 <div class="n-article-boutons"><a class="n-pilule n-pilule-vert" href="tel:+33${tel.slice(1)}">Appeler le ${telEsp}</a><a class="n-pilule n-pilule-ligne" href="${SITE}/devis" data-nav="devis">Demander un devis</a></div>
 </aside>
 </article>`;
