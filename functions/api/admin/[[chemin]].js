@@ -85,11 +85,12 @@ export async function onRequest(context) {
           avant: base(d.avant),
           apres: base(d.apres),
           portrait: d.portrait ? 1 : 0,
+          eligible: d.eligible === true ? 1 : d.eligible === false ? 0 : null,
         };
         if (!c.titre) return json({ erreur: 'Il manque un titre.' }, 400);
         if (!c.apres) return json({ erreur: 'Il manque la photo « après ».' }, 400);
-        await env.DB.prepare('INSERT INTO chantiers (id, titre, commune, texte, prestation, avant, apres, portrait, cree, publie) VALUES (?,?,?,?,?,?,?,?,?,1)')
-          .bind(c.id, c.titre, c.commune, c.texte, c.prestation, c.avant, c.apres, c.portrait, Date.now()).run();
+        await env.DB.prepare('INSERT INTO chantiers (id, titre, commune, texte, prestation, avant, apres, portrait, eligible, cree, publie) VALUES (?,?,?,?,?,?,?,?,?,?,1)')
+          .bind(c.id, c.titre, c.commune, c.texte, c.prestation, c.avant, c.apres, c.portrait, c.eligible, Date.now()).run();
         await viderCache(request);
         return json({ ok: true, id: c.id });
       }
@@ -107,10 +108,11 @@ export async function onRequest(context) {
           avant: d.avant != null ? base(d.avant) : actuel.avant,
           apres: d.apres != null && base(d.apres) ? base(d.apres) : actuel.apres,
           portrait: d.portrait != null ? (d.portrait ? 1 : 0) : actuel.portrait,
+          eligible: d.eligible === true ? 1 : d.eligible === false ? 0 : actuel.eligible,
         };
         if (!n.titre) return json({ erreur: 'Il manque un titre.' }, 400);
-        await env.DB.prepare('UPDATE chantiers SET titre=?, commune=?, texte=?, prestation=?, publie=?, avant=?, apres=?, portrait=? WHERE id=?')
-          .bind(n.titre, n.commune, n.texte, n.prestation, n.publie, n.avant, n.apres, n.portrait, cle).run();
+        await env.DB.prepare('UPDATE chantiers SET titre=?, commune=?, texte=?, prestation=?, publie=?, avant=?, apres=?, portrait=?, eligible=? WHERE id=?')
+          .bind(n.titre, n.commune, n.texte, n.prestation, n.publie, n.avant, n.apres, n.portrait, n.eligible == null ? null : n.eligible, cle).run();
         if (actuel.avant && actuel.avant !== n.avant) await supprimerPhoto(env, actuel.avant);
         if (actuel.apres && actuel.apres !== n.apres) await supprimerPhoto(env, actuel.apres);
         await viderCache(request);

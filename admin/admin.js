@@ -150,6 +150,19 @@
     var portraits = {};
     var retirerAvant = false;
     var prestation = existant ? existant.prestation : '';
+    // Éligible aux −50 % avec l'Avance immédiate : true, false, ou null si pas encore choisi
+    var eligible = existant && existant.eligible != null ? Boolean(existant.eligible) : null;
+    var choixEligible = form.querySelector('[data-eligible]');
+    function majEligible() {
+      choixEligible.querySelectorAll('.puce').forEach(function (b) {
+        var v = b.getAttribute('data-valeur') === 'oui';
+        b.setAttribute('aria-checked', String(eligible !== null && v === eligible));
+      });
+    }
+    choixEligible.querySelectorAll('.puce').forEach(function (b) {
+      b.onclick = function () { eligible = b.getAttribute('data-valeur') === 'oui'; majEligible(); };
+    });
+    majEligible();
     var puces = form.querySelector('[data-prestations]');
     var liste = infos.prestations && Object.keys(infos.prestations).length ? infos.prestations : PRESTAS;
 
@@ -211,6 +224,7 @@
       var titre = form.titre.value.trim();
       if (!choix.apres && !(existant && existant.apres)) return montrerErreur('Il manque la photo après.');
       if (!titre) { form.titre.focus(); return montrerErreur('Écris un petit titre pour ce chantier.'); }
+      if (eligible === null) { choixEligible.scrollIntoView({ behavior: 'smooth', block: 'center' }); return montrerErreur('Indique si ce chantier est éligible ou non aux −50 % de l’Avance immédiate.'); }
       var bases = {};
       attendre('Préparation des photos…');
       var suite = Promise.resolve();
@@ -223,7 +237,7 @@
       });
       suite.then(function () {
         voileTexte.textContent = existant ? 'Enregistrement…' : 'Publication…';
-        var donnees = { titre: titre, commune: form.commune.value.trim(), texte: form.texte.value.trim(), prestation: prestation || 'autre' };
+        var donnees = { titre: titre, commune: form.commune.value.trim(), texte: form.texte.value.trim(), prestation: prestation || 'autre', eligible: eligible };
         if (!existant) {
           donnees.avant = bases.avant || ''; donnees.apres = bases.apres; donnees.portrait = Boolean(portraits.apres);
           return api('chantiers', { method: 'POST', json: donnees });
@@ -267,6 +281,7 @@
         f.innerHTML = '<div class="fiche-photos' + (c.avant ? '' : ' une') + '">' + photos + '</div>' +
           '<div class="fiche-corps"><span class="etat' + (c.publie ? '' : ' etat-cache') + '">' + (c.publie ? 'Visible sur le site' : 'Caché') + '</span>' +
           '<h2>' + esc(c.titre) + '</h2><p>' + esc([infos.prestations && infos.prestations[c.prestation], c.commune].filter(Boolean).join(', ')) + '</p>' +
+          '<p class="fiche-eligible">' + (c.eligible == null ? 'Éligibilité aux −50&nbsp;% pas indiquée' : c.eligible ? 'Éligible aux −50&nbsp;%' : 'Non éligible aux −50&nbsp;%') + '</p>' +
           '<div class="fiche-boutons"><button type="button" class="bouton bouton-plein" data-aller="modifier/' + encodeURIComponent(c.id) + '">Modifier</button>' +
           '<button type="button" class="bouton bouton-ligne" data-basculer>' + (c.publie ? 'Cacher' : 'Remettre') + '</button>' +
           '<button type="button" class="bouton bouton-danger" data-supprimer>Supprimer</button></div></div>';

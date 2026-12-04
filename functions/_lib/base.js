@@ -42,6 +42,8 @@ export async function prepare(env) {
   ]);
   // colonne ajoutée après coup : orientation de la photo (1 = en hauteur)
   try { await env.DB.prepare('ALTER TABLE chantiers ADD COLUMN portrait INTEGER NOT NULL DEFAULT 0').run(); } catch (e) {}
+  // éligible aux −50 % avec l'Avance immédiate : 1, 0, ou vide si pas indiqué
+  try { await env.DB.prepare('ALTER TABLE chantiers ADD COLUMN eligible INTEGER').run(); } catch (e) {}
   pret = true;
 }
 

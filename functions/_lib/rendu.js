@@ -14,6 +14,7 @@ export function chantierHTML(c, i) {
   const meta = [
     c.prestationNom ? `<div><dt>Prestation</dt><dd>${esc(c.prestationNom)}</dd></div>` : '',
     c.commune ? `<div><dt>Commune</dt><dd>${esc(c.commune)}</dd></div>` : '',
+    c.eligible == null ? '' : `<div><dt>Avance immédiate</dt><dd>${c.eligible ? 'Éligible aux −50&nbsp;%<sup>*</sup>' : 'Non éligible aux −50&nbsp;%'}</dd></div>`,
   ].join('');
   let photos;
   if (c.avant) {
@@ -35,5 +36,6 @@ export function chantierHTML(c, i) {
 ${meta ? `<dl class="lb-chantier-meta">${meta}</dl>` : ''}
 </div>
 ${photos}
+${c.eligible ? '<p class="n-cd-note">* Avec l’Avance immédiate de l’Urssaf, sous réserve que votre inscription soit acceptée par AdomSAP et l’Urssaf.</p>' : ''}
 </article>`;
 }

@@ -322,3 +322,5 @@ html,body{overflow-x:clip}
 @media(min-width:1100px) and (max-width:1365px){.n-tel{display:none!important}}
 @media(min-width:1366px){.n-tel{display:inline!important;margin-left:0!important}}
 @media(max-width:1099px){.n-nav,.n-tete-devis{display:none!important}.n-burger{display:grid!important}.n-menu:not(.hidden){display:flex!important}}
+.n-cd-note{font-size:.95rem;color:var(--texte);margin:.9rem 0 0}
+.lb-chantier-meta sup{font-size:.7em}

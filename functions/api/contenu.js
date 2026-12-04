@@ -8,7 +8,7 @@ export const VIDE = { chantiers: [], absence: null, emplacements: {}, textes: {}
 export async function lireContenu(env) {
   if (!configure(env)) return VIDE;
   await prepare(env);
-  const { results } = await env.DB.prepare('SELECT id, titre, commune, texte, prestation, avant, apres, portrait, cree FROM chantiers WHERE publie = 1 ORDER BY cree DESC LIMIT 60').all();
+  const { results } = await env.DB.prepare('SELECT id, titre, commune, texte, prestation, avant, apres, portrait, eligible, cree FROM chantiers WHERE publie = 1 ORDER BY cree DESC LIMIT 60').all();
   const { results: reglages } = await env.DB.prepare("SELECT cle, valeur FROM reglages WHERE cle IN ('absence','emplacements','textes','contact','caches')").all();
   const r = {};
   for (const l of reglages) { try { r[l.cle] = JSON.parse(l.valeur); } catch (e) {} }

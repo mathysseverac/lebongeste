@@ -160,3 +160,4 @@ textarea.champ{resize:vertical}
 .apercu-article p{margin:0 0 .9rem}
 .apercu-article ul{padding-left:1.3rem}
 .etat-brouillon{background:#fff4dc;color:#7a5200}
+.fiche-eligible{font-size:.95rem;font-weight:700;color:var(--vert);margin:.1rem 0 .4rem}
