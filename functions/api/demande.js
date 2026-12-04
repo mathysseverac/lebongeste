@@ -150,7 +150,7 @@ ${photosNote}${skippedNote}
 ${details ? `<tr><td style="padding:6px 28px 0"><div style="background:#e3f2f0;border-radius:16px;padding:14px 18px;font-size:14px;line-height:1.7;color:#0f172a">${details}</div></td></tr>` : ''}
 <tr><td style="padding:18px 28px 0;font-size:15px;line-height:1.6;color:#475569">
 <p style="margin:0 0 14px">Besoin de me parler avant ? Appelez-moi au <a href="tel:+33610669435" style="color:#007271;font-weight:bold;text-decoration:none">06 10 66 94 35</a>, ou répondez simplement à ce mail.</p>
-<p style="margin:0 0 14px">Pour rappel, la facture passe par la coopérative AdomSAP. Mes prestations ouvrent droit au crédit d'impôt de 50 %, déductible dès la facture avec l'Avance immédiate si votre inscription est acceptée.</p>
+<p style="margin:0 0 14px">Pour rappel, la facture passe par la coopérative AdomSAP. Sur les prestations éligibles, vous ne réglez que la moitié grâce à l'Avance immédiate. Je vous précise sur le devis ce qui est éligible.</p>
 <p style="margin:0 0 24px;color:#0f172a">À très vite,<br><strong>Sylvain, Le bon geste</strong></p>
 </td></tr>
 <tr><td style="background:#032a28;padding:18px 28px;font-size:12px;line-height:1.6;color:#9fd3cd">Ce mail automatique fait suite à votre demande sur <a href="https://le-bon-geste.fr/" style="color:#ffffff">le-bon-geste.fr</a>. Jardinage et petits travaux à Mazamet, Aiguefonde et communes voisines.</td></tr>
@@ -163,7 +163,7 @@ ${prestation ? '\nPrestation : ' + prestation : ''}${ville ? '\nCommune : ' + vi
 
 Besoin de me parler avant ? Appelez-moi au 06 10 66 94 35, ou répondez simplement à ce mail.
 
-Pour rappel, la facture passe par la coopérative AdomSAP. Mes prestations ouvrent droit au crédit d'impôt de 50 %, déductible dès la facture avec l'Avance immédiate si votre inscription est acceptée.
+Pour rappel, la facture passe par la coopérative AdomSAP. Sur les prestations éligibles, vous ne réglez que la moitié grâce à l'Avance immédiate. Je vous précise sur le devis ce qui est éligible.
 
 À très vite,
 Sylvain, Le bon geste

@@ -339,17 +339,17 @@ const PAGES = {
     'accueil': {
         url: 'https://le-bon-geste.fr/',
         title: "Le bon geste, jardinier à Mazamet (Tarn)",
-        description: "Jardinier et multiservices à Mazamet et Aiguefonde : taille de haies, tonte, débroussaillage, petit bricolage. Services à la personne : 50 % de crédit d'impôt, déductible dès la facture avec l'Avance immédiate."
+        description: "Jardinier et multiservices à Mazamet et Aiguefonde : taille de haies, tonte, débroussaillage, petit bricolage. Services à la personne : −50 % dès la facture avec l'Avance immédiate, sur les prestations éligibles."
     },
     'services': {
         url: 'https://le-bon-geste.fr/catalogue',
         title: "Entretien de jardin, taille de haies, bricolage à Mazamet | Le bon geste",
-        description: "Jardinier à domicile à Mazamet et Aiguefonde : taille de haies, tonte, débroussaillage, nettoyage de terrasses, petit bricolage, assistance informatique. 50 % de crédit d'impôt."
+        description: "Jardinier à domicile à Mazamet et Aiguefonde : taille de haies, tonte, débroussaillage, nettoyage de terrasses, petit bricolage, assistance informatique. −50 % sur les prestations éligibles."
     },
     'sap': {
         url: 'https://le-bon-geste.fr/avantage-sap',
         title: "Crédit d'impôt jardinage de 50 % et Avance immédiate | Le bon geste",
-        description: "Services à la personne à Mazamet : le crédit d'impôt de 50 % sur le jardinage et les petits travaux, déductible dès la facture avec l'Avance immédiate via AdomSAP (sous réserve d'acceptation)."
+        description: "Services à la personne à Mazamet : le crédit d'impôt de 50 % sur le jardinage et les petits travaux, −50 % dès la facture avec l'Avance immédiate via AdomSAP, sur les prestations éligibles."
     },
     'guide': {
         url: 'https://le-bon-geste.fr/guide-urssaf',
@@ -359,7 +359,7 @@ const PAGES = {
     'realisations': {
         url: 'https://le-bon-geste.fr/realisations',
         title: "Avant, après : haies taillées autour de Mazamet | Le bon geste",
-        description: "Photos avant et après de mes chantiers de taille de haies et d'arbustes à Mazamet et alentours. Devis gratuit, 50 % de crédit d'impôt."
+        description: "Photos avant et après de mes chantiers de taille de haies et d'arbustes à Mazamet et alentours. Devis gratuit, −50 % sur les prestations éligibles."
     },
     'conseils': {
         url: 'https://le-bon-geste.fr/conseils',
@@ -809,7 +809,7 @@ if (dropzoneLabel && photoInput) {
     var PHRASES = [
         "Bonjour ! Moi c'est Sylvain.",
         "Une haie à tailler ? Je passe faire le devis, c'est gratuit.",
-        "Avec le crédit d'impôt, ça vous revient à moitié prix.",
+        "Sur les prestations éligibles, vous ne payez que la moitié.",
         "Je réponds sous 24 à 48 h. Promis.",
         "Mazamet, Aiguefonde et alentours : j'arrive !",
         "Pelouse, terrasse, étagère à fixer : on en parle ?"
@@ -818,9 +818,9 @@ if (dropzoneLabel && photoInput) {
     // Message de l'assistant selon la page
     var MESSAGES = {
         accueil: "Bonjour ! Je suis Sylvain. Je peux vous aider ?",
-        services: "Toutes ces prestations ouvrent droit au crédit d'impôt de 50 %. Une question sur l'une d'elles ?",
+        services: "Les −50 % s'appliquent aux prestations éligibles. Une question sur l'une d'elles ?",
         realisations: "Un travail du même genre chez vous ? Je passe faire le devis, c'est gratuit.",
-        sap: "Avec l'Avance immédiate, vous pouvez ne régler que la moitié. Je vous aide pour l'inscription.",
+        sap: "Sur les prestations éligibles, vous ne réglez que la moitié. Je vous le précise sur le devis.",
         guide: "Pas de démarche compliquée : je transmets le devis, AdomSAP vous envoie la facture.",
         devis: "Quelques infos et une photo si vous pouvez, et je vous rappelle sous 24 à 48 h.",
         contact: "Le plus simple, c'est de m'appeler. Sinon, laissez-moi un message.",
