@@ -338,27 +338,27 @@ document.addEventListener('DOMContentLoaded', function() {
 const PAGES = {
     'accueil': {
         url: 'https://le-bon-geste.fr/',
-        title: "Le bon geste, jardinier à Mazamet (Tarn)",
-        description: "Jardinier et multiservices à Mazamet et Aiguefonde : taille de haies, tonte, débroussaillage, petit bricolage. Services à la personne : −50 % dès la facture avec l'Avance immédiate, sur les prestations éligibles."
+        title: "Jardinier à Mazamet et Castres (Tarn) | Le bon geste",
+        description: "Jardinier à domicile à Mazamet, Castres et Aiguefonde : taille de haies, tonte, débroussaillage, petit bricolage. −50 % sur les prestations éligibles."
     },
     'services': {
         url: 'https://le-bon-geste.fr/catalogue',
-        title: "Entretien de jardin, taille de haies, bricolage à Mazamet | Le bon geste",
-        description: "Jardinier à domicile à Mazamet et Aiguefonde : taille de haies, tonte, débroussaillage, nettoyage de terrasses, petit bricolage, assistance informatique. −50 % sur les prestations éligibles."
+        title: "Entretien de jardin à Mazamet et Castres | Le bon geste",
+        description: "L'entretien qu'on demande à un paysagiste, à Mazamet et Castres : taille de haies, tonte, débroussaillage, terrasses, petit bricolage. Devis gratuit."
     },
     'sap': {
         url: 'https://le-bon-geste.fr/avantage-sap',
-        title: "Crédit d'impôt jardinage de 50 % et Avance immédiate | Le bon geste",
-        description: "Services à la personne à Mazamet : le crédit d'impôt de 50 % sur le jardinage et les petits travaux, −50 % dès la facture avec l'Avance immédiate via AdomSAP, sur les prestations éligibles."
+        title: "Crédit d'impôt jardinage et Avance immédiate | Le bon geste",
+        description: "Jardinage à Mazamet et Castres : −50 % dès la facture avec l'Avance immédiate via AdomSAP, sur les prestations éligibles au crédit d'impôt."
     },
     'guide': {
         url: 'https://le-bon-geste.fr/guide-urssaf',
         title: "Payer avec AdomSAP : le mode d'emploi | Le bon geste",
-        description: "Comment fonctionnent la facturation par la coopérative AdomSAP et l'Avance immédiate pour vos travaux à domicile avec Le bon geste à Mazamet : étapes et conditions."
+        description: "Facturation par la coopérative AdomSAP et Avance immédiate pour vos travaux à domicile avec Le bon geste : les étapes et les conditions."
     },
     'realisations': {
         url: 'https://le-bon-geste.fr/realisations',
-        title: "Avant, après : haies taillées autour de Mazamet | Le bon geste",
+        title: "Avant, après : mes chantiers à Mazamet | Le bon geste",
         description: "Photos avant et après de mes chantiers de taille de haies et d'arbustes à Mazamet et alentours. Devis gratuit, −50 % sur les prestations éligibles."
     },
     'conseils': {
@@ -373,13 +373,13 @@ const PAGES = {
     },
     'contact': {
         url: 'https://le-bon-geste.fr/contact',
-        title: "Contact : jardinier à Mazamet et Aiguefonde | Le bon geste",
-        description: "Appelez-moi au 06 10 66 94 35 ou écrivez-moi. Jardinage et petits travaux à Mazamet, Aiguefonde et communes voisines, dans un rayon de 20 km."
+        title: "Contact : jardinier à Mazamet et Castres | Le bon geste",
+        description: "Appelez-moi au 06 10 66 94 35 ou écrivez-moi. Jardinage et petits travaux à Mazamet, Castres, Aiguefonde et alentours."
     },
     'faq': {
         url: 'https://le-bon-geste.fr/faq',
         title: "FAQ jardinage et petits travaux à Mazamet | Le bon geste",
-        description: "Prestations, devis gratuit, crédit d'impôt de 50 % et Avance immédiate via AdomSAP, zone d'intervention autour de Mazamet : les réponses aux questions fréquentes."
+        description: "Devis gratuit, −50 % avec AdomSAP, zone d'intervention autour de Mazamet et Castres : mes réponses aux questions fréquentes."
     },
     'mentions': {
         url: 'https://le-bon-geste.fr/mentions-legales',
